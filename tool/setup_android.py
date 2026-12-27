@@ -2,7 +2,7 @@ import os
 
 print("Configuring Android assets and app icon...")
 # Ensure directories exist
-os.makedirs("assets/icon", exist_ok: p := True)
+os.makedirs("assets/icon", exist_ok=True)
 
 # Create a clean SVG-like or simple dummy image representation if needed
 # flutter_launcher_icons will read assets/icon/app_icon.png
