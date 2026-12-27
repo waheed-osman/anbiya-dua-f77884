@@ -1,0 +1,40 @@
+name: anbiya_dua
+description: "تطبيق إسلامي شامل لعرض أدعية الأنبياء والمرسلين المذكورة في القرآن الكريم والسنة النبوية."
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  share_plus: ^11.0.0
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  audioplayers: ^6.0.0
+  http: ^1.5.0
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/factory/
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#0D47A1"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  min_sdk_android: 21
